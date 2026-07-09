@@ -2,3 +2,4 @@ out
 node_modules
 guide.epub
 akashacms-embeddables.db
+package-lock.json
